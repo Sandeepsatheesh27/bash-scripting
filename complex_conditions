@@ -1,0 +1,32 @@
+#!/bin/bash
+
+#AND condition (&&)
+
+read -p "Enter your age: " age
+read -p "Enter your country: " country
+
+if [[ $age -ge 18 && $country == "India" ]]; then
+	echo "You are eligible"
+else
+	echo "You are not eligible"
+fi
+
+#OR condition (||)
+
+read -p "Enter the day (Mon-Sun): " day
+
+if [[ $day == sunday || $day == saturday ]]; then
+	echo "Holiday"
+else
+	echo "No Holiday, get ready"
+fi
+
+#NOT condition (!)
+
+read -p "Enter your username: " user
+
+if [[ ! $user == admin ]]; then
+	echo "Invalid user"
+else
+	echo "Welcome Admin (Sandeep)"
+fi
